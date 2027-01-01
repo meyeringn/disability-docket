@@ -1,0 +1,73 @@
+/* Disability Docket: the Clerk's file drawer. Cabinet green, manila folders, rubber-stamp ink. */
+:root {
+  --cabinet: #1f3d36; --cabinet-2: #2d544a; --manila: #f2cf7a; --sheet: #fffdf6; --page: #e4ebe6;
+  --ink: #16211e; --muted: #47544f; --blue: #1b3a8c; --red: #a11a2c; --violet: #5b2a86; --green: #17603a;
+  --display: "Zilla Slab", Rockwell, Georgia, serif; --stampf: "Courier Prime", "Courier New", monospace;
+  --text: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font: 1.125rem/1.55 var(--text); color: var(--ink); background: var(--page); overflow-wrap: break-word; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.1; margin: 0 0 .6rem; text-wrap: balance; }
+h1 { font-size: clamp(2.6rem, 7.5vw, 5rem); line-height: 1; letter-spacing: -.01em; }
+h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin-top: 3.5rem; }
+h3 { font-size: 1.45rem; }
+p { margin: 0 0 .8rem; max-width: 68ch; }
+a { color: var(--blue); text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 4px solid var(--blue); outline-offset: 3px; }
+main:focus { outline: none; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.small { font-size: 1rem; color: var(--muted); }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 16px; top: -80px; z-index: 5; background: #fff; color: var(--ink); padding: 12px 16px; font-weight: 700; }
+.skip:focus { top: 12px; }
+
+.top, .hero { background: var(--cabinet); color: #fff; }
+.top :focus-visible, .hero :focus-visible, .foot :focus-visible { outline-color: var(--manila); }
+.top__in { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 14px; }
+.brand { font: 700 1.5rem/1 var(--display); color: var(--manila); text-decoration: none; padding: 10px 0; }
+.lang { font: 700 1rem var(--text); min-height: 44px; padding: 8px 16px; background: transparent; color: #fff; border: 2px solid #fff; border-radius: 4px; cursor: pointer; }
+.lang:hover { background: #fff; color: var(--ink); }
+.hero { padding: 40px 0 0; }
+.lede { font-size: 1.25rem; max-width: 60ch; margin-bottom: 2.25rem; }
+
+/* The drawer: one folder tab per hearing resolution, oldest at the left. */
+.drawer { background: var(--cabinet-2); border: 3px solid #0f241f; border-bottom: 0; border-radius: 10px 10px 0 0; padding: 24px 24px 20px; }
+.drawer h2 { margin-top: 0; }
+.drawer .small { color: #fff; margin: 0; }
+.tabs { list-style: none; margin: 20px 0; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 172px), 1fr)); }
+.tab { display: flex; flex-direction: column; gap: 2px; min-height: 84px; height: 100%; padding: 10px 12px; background: var(--manila); color: var(--ink); text-decoration: none; border-radius: 10px 10px 2px 2px; border-bottom: 8px solid var(--blue); }
+.tab:hover .tab__t { text-decoration: underline; }
+.tab__n { font: 700 1.15rem/1.2 var(--stampf); }
+.tab__t { font-size: 1.05rem; line-height: 1.25; font-weight: 700; flex: 1; }
+.tab__s { font-size: 1rem; line-height: 1.25; margin-top: 6px; }
+.tab--none { background: var(--sheet); border-bottom: 8px dashed var(--red); }
+.tab--related, .tab--new { border-bottom-style: double; border-bottom-color: var(--violet); }
+
+.folder { margin: 0 0 28px; scroll-margin-top: 16px; }
+.folder:focus { outline: 4px solid var(--blue); outline-offset: 4px; }
+.folder__tab { display: inline-block; margin: 0; background: var(--manila); font: 700 1.1rem/1 var(--stampf); padding: 12px 20px 10px; border-radius: 10px 10px 0 0; }
+.folder__body { background: var(--sheet); border-top: 8px solid var(--manila); padding: 20px 24px 12px; border-radius: 0 6px 6px 6px; }
+.folder__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 8px 24px; margin-bottom: .5rem; }
+.folder__head h3 { flex: 1 1 320px; margin: 4px 0 0; }
+.stamp { font: 700 1.05rem/1.1 var(--stampf); text-transform: uppercase; margin: 0 8px 6px 0; padding: 9px 12px 7px; border: 3px solid; border-radius: 4px; transform: rotate(-2.5deg); color: var(--blue); }
+.stamp--none { color: var(--red); border-style: dashed; }
+.stamp--law, .stamp--voters { color: var(--green); }
+.stamp--related, .stamp--new, .stamp--committee, .stamp--held { color: var(--violet); }
+.note { border-left: 6px solid var(--manila); padding-left: 14px; }
+.wait { font-weight: 700; }
+details { border-top: 1px solid #8a968f; }
+summary { cursor: pointer; font-weight: 700; padding: 12px 0; min-height: 44px; }
+.steps { list-style: none; margin: 0 0 1rem; padding: 0; }
+.steps li { display: grid; gap: 0 20px; padding: 8px 0; }
+.steps__d { font-weight: 700; }
+.links { display: flex; flex-wrap: wrap; gap: 4px 24px; border-top: 1px solid #8a968f; padding-top: 10px; max-width: none; }
+.links a { padding: 4px 0; }
+.method ul { padding-left: 1.2rem; max-width: 68ch; }
+.method li { margin-bottom: .6rem; }
+.notice { background: #fff; padding: 16px; margin-top: 24px; }
+.foot { background: var(--cabinet); color: #fff; margin-top: 56px; padding: 32px 0; font-size: 1rem; }
+.foot a { color: var(--manila); display: inline-block; padding: 2px 0; }
+@media (min-width: 640px) { .steps li { grid-template-columns: 12rem 1fr; } .drawer { padding: 32px 36px 28px; } }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+@media print { .lang, .skip { display: none; } .folder { break-inside: avoid; } .top, .hero, .foot { background: #fff; color: #000; } .drawer { background: #fff; } .drawer .small, .foot a, .brand { color: #000; } }

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://meyeringn.goatcounter.com; connect-src 'self' https://meyeringn.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>Disability Docket: what Philadelphia City Council did with its disability business</title>
+<meta name="description" content="Philadelphia City Council's disability bills, hearings and statements since 2020, and what happened after each was filed. Free, nonpartisan, in English and Spanish.">
+<meta name="theme-color" content="#1f3d36">
+<meta property="og:title" content="Disability Docket">
+<meta property="og:description" content="Filed. Stamped. Then what? Philadelphia City Council's disability business since 2020.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://meyeringn.github.io/disability-docket/">
+<meta property="og:image" content="https://meyeringn.github.io/disability-docket/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Share card for Disability Docket: an open file drawer of 14 folders, 10 stamped Heard, under the words Filed. Stamped. Then what?">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231f3d36'/%3E%3Cpath d='M8 18h20l6 7h22v27H8z' fill='%23f2cf7a'/%3E%3Cpath d='M20 38l8 8 16-15' fill='none' stroke='%231b3a8c' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Courier+Prime:wght@700&family=Zilla+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to main content</a>
+<header class="top"><div class="wrap top__in">
+  <a class="brand" href="./">Disability Docket</a>
+  <button type="button" class="lang" id="langBtn" lang="es">Español</button>
+</div></header>
+<main id="main" tabindex="-1">
+  <section class="hero" aria-labelledby="h1"><div class="wrap">
+    <h1 id="h1" data-i18n="h1">Filed. Stamped. Then what?</h1>
+    <p class="lede" data-i18n="lede">When Philadelphia City Council takes up a disability issue, the paper trail starts with a file number. This docket follows each one since 2020: what it asked for, who filed it, and what happened next.</p>
+    <div class="drawer">
+      <h2 id="hDrawer"></h2>
+      <p id="drawerLine"></p>
+      <ul class="tabs" id="tabs" aria-labelledby="hDrawer"></ul>
+      <p class="small" data-i18n="drawerNote">"No hearing found" means we couldn't find one in the public records we checked. It doesn't prove a hearing never happened.</p>
+    </div>
+  </div></section>
+  <div class="wrap">
+    <noscript><p class="notice">This page needs JavaScript to show the docket. You can <a href="data/disability-docket.csv">download it as a CSV</a> instead.</p></noscript>
+    <section aria-labelledby="hHearings"><h2 id="hHearings" data-i18n="hHearings">Hearings Council authorized</h2><p data-i18n="pHearings"></p><div id="list-hearings"></div></section>
+    <section aria-labelledby="hBills"><h2 id="hBills" data-i18n="hBills">Bills and the City Charter</h2><p data-i18n="pBills"></p><div id="list-bills"></div></section>
+    <section aria-labelledby="hStatements"><h2 id="hStatements" data-i18n="hStatements">Statements and special committees</h2><p data-i18n="pStatements"></p><div id="list-statements"></div></section>
+    <section class="method" aria-labelledby="hM">
+      <h2 id="hM" data-i18n="hMethod">Before you quote this</h2>
+      <ul><li data-i18n="m1"></li><li data-i18n="m2"></li><li data-i18n="m3"></li><li data-i18n="m4"></li><li data-i18n="m5"></li></ul>
+      <p><a href="data/disability-docket.csv" data-i18n="csv">Download the docket (CSV)</a> · <a href="https://github.com/phila-urban-future/council" data-i18n="dataLink">Council data source</a> · <a href="https://phlcouncil.com/council-members/" data-i18n="contact">Council offices and phone numbers</a></p>
+    </section>
+  </div>
+</main>
+<footer class="foot"><div class="wrap">
+  <p><strong data-i18n="verifiedLabel">Data last verified:</strong> <span id="verified">December 31, 2026</span></p>
+  <p data-i18n="footBy">Built by Nico Meyering, a Disabled civic technologist. He chairs the Philadelphia Mayor's Commission on People with Disabilities. This is his personal project and doesn't speak for the Commission or the City.</p>
+  <p><a href="https://github.com/meyeringn/disability-docket/issues/new?template=data-error.yml" data-i18n="footReport">Report a mistake or a missing hearing</a> · <a href="https://github.com/meyeringn/disability-docket/issues/new?template=access-barrier.yml" data-i18n="footBarrier">Report an access barrier in this tool</a> · <a href="https://meyeringn.github.io/still-waiting/" data-i18n="sister">Still Waiting: the same question for state bills</a> · <a href="https://github.com/meyeringn/disability-docket" data-i18n="footCode">Source code</a></p>
+  <p data-i18n="footCount">Page visits are counted anonymously with GoatCounter. No cookies.</p>
+</div></footer>
+<script src="js/items.js"></script>
+<script src="js/core.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+<script src="js/gc.js"></script>
+<script data-goatcounter="https://meyeringn.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

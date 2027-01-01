@@ -1,0 +1,8 @@
+{
+  "name": "disability-docket",
+  "version": "1.0.0",
+  "description": "What Philadelphia City Council did with its disability business since 2020.",
+  "private": true,
+  "scripts": { "test": "node --test tests/*.test.js", "start": "python3 -m http.server 8080" },
+  "license": "MIT"
+}

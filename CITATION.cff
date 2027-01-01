@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use the Disability Docket or its data, please cite it as below."
+title: "Disability Docket: What Philadelphia City Council Did With Its Disability Business"
+abstract: "A free, nonpartisan, bilingual record of Philadelphia City Council's disability bills, hearing authorizations and statements since 2020, and what happened after each was filed."
+authors:
+  - family-names: Meyering
+    given-names: Nico
+type: software
+license: MIT
+version: 1.0.0
+date-released: "2026-12-31"
+url: "https://meyeringn.github.io/disability-docket/"
+repository-code: "https://github.com/meyeringn/disability-docket"
+keywords:
+  - disability rights
+  - accessibility
+  - civic technology
+  - city council
+  - Philadelphia
